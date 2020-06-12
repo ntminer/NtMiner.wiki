@@ -1,6 +1,6 @@
 # 下载开源矿工
 
-# 阿里云：
+# 阿里云：树大招风，由于竞品恶意竞争，当您使用谷歌浏览器打开下载页面时会提示不安全，非谷歌浏览器不会。
 
 ## [下载开源矿工挖矿端](https://minerjson.oss-cn-beijing.aliyuncs.com/NTMiner1.zip)
 
